@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "de13721859f21c0d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0676ce0df91f8301",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60a7f7c793b185ce",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "90-素材/2026-12-16_首批设定/01_世界观与长篇剧情总纲.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01_世界观与长篇剧情总纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e75064310567bbe2",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ded26ad22064724",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "152ca2ce5a87865f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c93937af7591a27d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "07b55ba94ba89bfb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9e29f2cdf8487983",
+    "type": "split",
+    "children": [
+      {
+        "id": "959fd19e12348464",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a5333284a94b3f35",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "欢迎.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "2e92b44aabb292c6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "欢迎.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "634c1d3d6420a842",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1ed4de82acf150b9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "6a5f75b20e256a50",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "欢迎.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "60a7f7c793b185ce",
+  "lastOpenFiles": [
+    "00-总览/新版设定总纲-热血升级轻松搞笑版.md",
+    "90-素材/2026-12-16_首批设定/01_世界观与长篇剧情总纲.md",
+    "90-素材/2026-12-16_补充正文/第001章-标准答案（用户原稿）.md",
+    "AGENTS.md",
+    "写在故事开始之前.md",
+    "力量压力测试.md",
+    "99-模板/人物模板.md",
+    "03-力量体系/神权序列/星星.md",
+    "03-力量体系/神权序列/月亮.md",
+    "03-力量体系/神权序列/倒吊人.md",
+    "01-世界观/地点/苍蓝星.md",
+    "00-总览/整理约定.md",
+    "00-总览/文风基准.md",
+    "00-总览/写作工具与使用取舍.md",
+    "01-世界观/地点/临江市第三超凡中学.md",
+    "01-世界观/地点/临江市.md",
+    "01-世界观/地点/东洲联邦.md",
+    "03-力量体系/神权序列/高塔.md",
+    "04-剧情/正文（第一卷：今天也很幸运）/第004章.md",
+    "04-剧情/正文（第一卷：今天也很幸运）/第001章-标准答案.md",
+    "04-剧情/正文（第一卷：今天也很幸运）/第002章-觉醒之前.md",
+    "04-剧情/正文（第一卷：今天也很幸运）/第003章-很高兴为您服务.md",
+    "04-剧情/逐章记录/第002章记录—觉醒之前.md",
+    "04-剧情/成长与资源台账.md",
+    "04-剧情/十二卷规划.md",
+    "未命名",
+    "04-剧情/事件/命运锁定遗迹.md",
+    "04-剧情/正文/重写稿",
+    "90-素材/2026-12-16_补充正文",
+    "05-伏笔/档案/周启明的觉醒恐惧.md~RF777675.TMP",
+    "05-伏笔/档案/觉醒数据授权.md~RF777617.TMP",
+    "05-伏笔/伏笔总表.md~RF7775aa.TMP",
+    "04-剧情/开篇连续性.md~RF77755c.TMP",
+    "00-总览/文风基准.md~RF7768aa.TMP",
+    "00-总览/文风基准.md~RF775699.TMP",
+    "04-剧情/成长与资源台账.md~RF77562b.TMP"
+  ]
+}
